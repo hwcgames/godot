@@ -2696,7 +2696,7 @@ bool Viewport::_gui_control_has_focus(const Control *p_control, bool p_ignore_hi
 	return (!p_ignore_hidden_focus || !gui.hide_focus) && gui.key_focus == p_control;
 }
 
-void Viewport::_gui_control_grab_focus(Control *p_control, bool p_hide_focus = false) {
+void Viewport::_gui_control_grab_focus(Control *p_control, bool p_hide_focus) {
 	Window *base_window = get_base_window();
 	if (base_window->is_multi_viewport_focus_enabled()) {
 		// Release previous focus.
